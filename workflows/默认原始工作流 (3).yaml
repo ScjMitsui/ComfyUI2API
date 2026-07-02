@@ -1,0 +1,17 @@
+description: "Default workflow with WeiLin Prompt Editor (waiANIPONYXL v1.40)"
+nodes:
+  positive_prompt:
+    id: "27"
+    field: "positive"
+  negative_prompt:
+    id: "7"
+    field: "text"
+  latent_image:
+    id: "19"
+    width: "width"
+    height: "height"
+    batch_size: "batch_size"
+  sampler:
+    id: "3"
+    fields:
+      seed: "seed"
